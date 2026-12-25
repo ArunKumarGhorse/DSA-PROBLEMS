@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0055-jump-game) |
+| [0152-maximum-product-subarray](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0219-contains-duplicate-ii) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0070-climbing-stairs) |
+| [0152-maximum-product-subarray](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/ArunKumarGhorse/DSA-PROBLEMS/tree/master/0518-coin-change-ii) |
