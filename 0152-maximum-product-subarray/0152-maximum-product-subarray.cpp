@@ -1,14 +1,16 @@
 class Solution {
 public:
-    int maxProduct(vector<int>& arr) {
-        int n = arr.size(),currmax=arr[0],currmin=arr[0],res=arr[0];
-        for(int i=1;i<n;i++){
+    int maxProduct(vector<int>& nums) {
+        int currmax=1,maxi=INT_MIN;
+        int curmin=1,mini=INT_MAX;
+        for(int i=0;i<nums.size();i++){
+            if(nums[i]<0) swap(currmax,curmin);
+            currmax=max(nums[i],currmax*nums[i]);
+            maxi=max(currmax,maxi);
 
-            if(arr[i]<0) swap(currmax,currmin);
-            currmax = max(arr[i],currmax*arr[i]);
-            currmin = min(arr[i],currmin*arr[i]);
-            res = max(res,currmax);
+            curmin=min(nums[i],curmin*nums[i]);
+            mini=min(mini,curmin);
         }
-        return res;
+        return max(maxi,mini);
     }
 };
